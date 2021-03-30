@@ -3,26 +3,28 @@
 
 **Scenario:** 
 
-Need valid email address
-Valid phone number
-If the system couldn’t find valid phone number and email address then recheck the whole process
-**Exception:**
+1. Need valid email address
+2. Valid phone number
+3. If the system couldn’t find valid phone number and email address then recheck the whole process
 
-Many request at a time is not controllable for the server.
-Too much user at a same time can cause server traffic
-User Input error
+****Exception:****
+
+1. Many request at a time is not controllable for the server.
+2. Too much user at a same time can cause server traffic
+3. User Input error
 
 **Precondition:**
-Users have  stable internet connection
-Users have devices that support internet service.
-Users can read and write English
+1. Users have  stable internet connection
+2. Users have devices that support internet service.
+3. Users can read and write English
+
 **Post condition:**
 
-**Successful:** User can login the web server.
+1. **Successful:** User can login the web server.
 
-**Unsuccessful:** User can’t register to check the server
+2. **Unsuccessful:** User can’t register to check the server
 
-**Exception:** Stay in the same page if possible.
+3. **Exception:** Stay in the same page if possible.
 
 
 ### Title: Search Item
