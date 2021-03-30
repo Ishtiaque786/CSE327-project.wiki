@@ -1,5 +1,5 @@
-## .Title: Login and Register
-Actor: User and admin
+### Title: Login and Register
+**Actor:** User and admin
 Scenario: 
 Need valid email address
 Valid phone number
