@@ -1,4 +1,4 @@
-.Title: Login and Register
+## .Title: Login and Register
 Actor: User and admin
 Scenario: 
 Need valid email address
