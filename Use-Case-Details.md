@@ -108,7 +108,7 @@
 3. Exception: Stay in the same page if possible.
 
 ## Title: Item Details
-**Actor: **User
+**Actor:** User
 
 **Scenario:**
 1. User tell the condition of the product
@@ -127,10 +127,10 @@
 4. User have to logged into the system to see the details of the item
 
 **Post condition:**
-1. Successful: User view the details of the item successfully.
 2. Unsuccessful: Due to server problem user couldn’t view the details of the item.
 3. Exception: Stay in the same page if possible.
 
+1. Successful: User view the details of the item successfully.
 ## Title: Contact
 **Actor:** User
 
@@ -193,7 +193,7 @@
 2. For giving fake sell post admin can ban user 
 3. Admin can delete fake review.
 
-**Exception: **
+**Exception:**
 1. Many requests at a time are not controllable for the server.
 2. Admin Input error.
 3. Because of server traffic admin could not login the server.
