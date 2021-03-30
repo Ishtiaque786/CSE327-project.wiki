@@ -1,10 +1,13 @@
 ### Title: Login and Register
 **Actor**: User and admin
+
 **Scenario:** 
+
 Need valid email address
 Valid phone number
 If the system couldn’t find valid phone number and email address then recheck the whole process
 **Exception:**
+
 Many request at a time is not controllable for the server.
 Too much user at a same time can cause server traffic
 User Input error
@@ -14,9 +17,12 @@ Users have  stable internet connection
 Users have devices that support internet service.
 Users can read and write English
 **Post condition:**
-Successful: User can login the web server.
-Unsuccessful: User can’t register to check the server
-Exception: Stay in the same page if possible.
+
+**Successful:** User can login the web server.
+
+**Unsuccessful:** User can’t register to check the server
+
+**Exception:** Stay in the same page if possible.
 
 
 ### Title: Search Item
