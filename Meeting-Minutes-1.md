@@ -8,12 +8,26 @@
 
 ## Decisions
 * Project name would be Bharamara
-* Python Programming Language is selected for the project.
-* Django is selected as a FrameWork.
+* PHP Programming Language is selected for the project.
+* HTML is selected as a FrameWork.
 
 ## Actions
 * Research more about online shop
 * Research on how people deal on online shop
+
+
+| Action | Allocated Team Member(s) | Deadline |
+| --- | --- | --- |
+| Create Slack, Trello, GIT account | IMR | 12.03.21 |
+| SRS | MHS, IMR, TT | 13.03.21 |
+
+
+            
+
+
+
+
+
 
              
 
