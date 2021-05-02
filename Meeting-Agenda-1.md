@@ -1,4 +1,3 @@
-#  Meeting Agenda 1
 
 **Date/Location:** 11-March-2021 at 19:30 by Google Meet
 
